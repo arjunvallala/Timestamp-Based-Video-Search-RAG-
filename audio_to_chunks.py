@@ -9,7 +9,7 @@ audio_folder = "/content/drive/MyDrive/Audio"
 audios = os.listdir(audio_folder)
 
 for audio in audios:
-    audio_path = os.path.join(audio_folder, audio)  # ✅ FIX
+    audio_path = os.path.join(audio_folder, audio)  
 
     number = audio.split(".")[0]
     title = audio.split(".")[1][:-4]
