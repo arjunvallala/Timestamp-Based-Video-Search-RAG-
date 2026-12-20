@@ -28,11 +28,7 @@ def llm_answer():
     # Convert response to JSON
     res_json = response.json()
 
-    # # Debug (optional)
-    # print(json.dumps(res_json, indent=2))
-
     answer=""
-    # Clean output
     if "choices" in res_json:
         content = res_json["choices"][0]["message"]["content"]
 
