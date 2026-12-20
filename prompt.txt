@@ -1,0 +1,31 @@
+
+You are given multiple video segments.
+
+Each segment contains:
+- title
+- start time (in seconds)
+- end time (in seconds)
+- text (spoken content)
+
+Your task:
+Find the segment that best answers the user's query.
+
+Data:
+title                                What will we L
+start                                         288.2
+end                                           290.2
+text      Which is our Python programming language.
+Name: 64, dtype: object
+
+User Query:
+why didd we choose python
+
+Instructions:
+- Select the most relevant segment
+- Return only:
+  - title
+  - start time
+  - end time
+  - short explanation (1–2 lines)
+
+Answer:
